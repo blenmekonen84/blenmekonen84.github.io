@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blen Mekonen | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="#home">Blen Mekonen</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hi, I'm <span class="highlight">Blen Mekonen</span></h1>
+                    <p class="subtitle">Electrical and Computer Engineering Student at Carnegie Mellon University </p>
+                    <p class="description">Building intelligent systems and innovative solutions. Currently exploring AI applications and systems-level programming.</p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-photo-wrapper">
+                        <img src="assets/images/profile.png" alt="Blen Mekonen" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>I'm a passionate student at Carnegie Mellon University pursuing a degree in Electrical and Computer Engineering. I'm deeply interested in AI, machine learning, and systems programming. With experience in research, teaching, and leadership, I'm committed to using technology to solve real-world problems.</p>
+                    
+                    <h3>Interests & Goals</h3>
+                    <ul class="interests-list">
+                        <li><strong>AI & Machine Learning:</strong> Developing models to diagnose neurological disorders and optimize neural network architectures</li>
+                        <li><strong>Systems Programming:</strong> Currently learning Rust and deepening my understanding of low-level systems</li>
+                        <li><strong>Leadership & Community:</strong> Building diverse and inclusive communities through NSBE and mentorship</li>
+                        <li><strong>Innovation:</strong> Creating solutions that combine hardware, software, and human-centered design</li>
+                    </ul>
+                </div>
+                <div class="about-skills">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4>Intermediate</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">Python</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Learning</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">Rust</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Neural Networks</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Tools & Systems</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Linux</span>
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">Circuit Design</span>
+                                <span class="skill-tag">Cloud Computing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <p class="section-subtitle">Here are some of my recent projects and work</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-small">
+                            <i class="fas fa-radio"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AM Radio Receiver</h3>
+                        <p class="project-subtitle">Carnegie Mellon University</p>
+                        <p>Built and analyzed an AM radio receiver using LC resonance circuits. Applied frequency domain analysis (FFT) to identify carrier signals. Investigated amplitude modulation and demodulation using diode rectification and RC filtering.</p>
+                        <div class="project-tags">
+                            <span>Circuit Design</span>
+                            <span>Signal Processing</span>
+                            <span>FFT Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-small">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Alzheimer's Disease Diagnosis</h3>
+                        <p class="project-subtitle">AI Research at Carnegie Mellon</p>
+                        <p>Developed an AI model to diagnose stages of Alzheimer's disease using convolutional neural networks. Collaborated with students from across the nation on multiple research projects with presentations to CMU faculty.</p>
+                        <div class="project-tags">
+                            <span>Machine Learning</span>
+                            <span>CNN</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-small">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>CMU Courses Platform</h3>
+                        <p class="project-subtitle">Scotty Labs</p>
+                        <p>Contributing to the revamp of CMU's course infrastructure on both backend and frontend. Currently learning Rust to deepen understanding of systems-level programming and improve platform performance.</p>
+                        <div class="project-tags">
+                            <span>Full Stack</span>
+                            <span>Rust</span>
+                            <span>Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - Placeholder -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-small">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Coming Soon</h3>
+                        <p class="project-subtitle">New Project in Development</p>
+                        <p>I'm constantly working on new projects. Check back soon for updates on exciting new work combining AI, embedded systems, and innovative applications.</p>
+                        <div class="project-tags">
+                            <span>Placeholder</span>
+                            <span>Stay Tuned</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos">
+        <div class="container">
+            <h2>Games & Videos</h2>
+            <p class="section-subtitle">Check out my chess games and baking adventures!</p>
+            
+            <div class="videos-grid">
+                <!-- Chess Games Section -->
+                <div class="video-category">
+                    <div class="category-header">
+                        <i class="fas fa-chess"></i>
+                        <h3>Chess Game</h3>
+                    </div>
+                    <div class="video-container">
+                        <iframe width="100%" height="400" src="https://blenmekonen84.github.io/chess-game/" 
+                                title="Chess Game" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
+                    </div>
+                    <div class="video-description">
+                        <h4>Interactive Chess Game</h4>
+                        <p>A fully functional chess game built with JavaScript. Play against the computer or another player. Click the button below to view the source code on GitHub.</p>
+                        <div class="button-group">
+                            <a href="https://blenmekonen84.github.io/chess-game/" target="_blank" class="repo-link">
+                                <i class="fas fa-gamepad"></i> Play Chess
+                            </a>
+                            <a href="https://github.com/blenmekonen84/chess-game" target="_blank" class="repo-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Baking Games Section -->
+                <div class="video-category">
+                    <div class="category-header">
+                        <i class="fas fa-birthday-cake"></i>
+                        <h3>Baking Game</h3>
+                    </div>
+                    <div class="video-container">
+                        <div class="baking-preview">
+                            <i class="fas fa-play-circle"></i>
+                            <p>Baking Game Video</p>
+                            <small>Watch the gameplay video in the README</small>
+                        </div>
+                    </div>
+                    <div class="video-description">
+                        <h4>Baking Adventures Game</h4>
+                        <p>A fun baking game where you create delicious treats! Check out the gameplay video and source code on the GitHub repository. Watch the demo video in the README!</p>
+                        <div class="button-group">
+                            <a href="https://github.com/blenmekonen84/baking-game" target="_blank" class="repo-link">
+                                <i class="fab fa-github"></i> View on GitHub
+                            </a>
+                            <a href="https://github.com/blenmekonen84/baking-game#readme" target="_blank" class="repo-link">
+                                <i class="fas fa-video"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>NSBE Corporate Liaison</h3>
+                        <p class="timeline-date">September 2025 – Present</p>
+                        <p>Serve as primary point of contact between NSBE and external corporations, securing funding and professional development opportunities. Coordinated outreach efforts that helped raise over $800 for the organization.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>AI Scholars Teaching Assistant</h3>
+                        <p class="timeline-date">January 2026 – Present</p>
+                        <p>Teaching core AI and machine learning concepts to students, reinforcing programming skills in Python and neural networks through hands-on projects and mentorship.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>AI Research</h3>
+                        <p class="timeline-date">June 2024 – July 2024</p>
+                        <p>Developed an AI model to diagnose stages of Alzheimer's disease using convolutional neural networks. Collaborated with students nationwide on multiple projects.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>FNE Technology Internship</h3>
+                        <p class="timeline-date">August 2024 – May 2025</p>
+                        <p>Expanded knowledge of AI applications in neurological disorders. Gained exposure to Linux, cloud computing, cybersecurity, and hardware systems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Feel free to reach out. I'm always interested in connecting with fellow engineers and innovators!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:blenmekonen1@gmail.com">blenmekonen1@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>667-280-0077</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-school"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Carnegie Mellon University, Pittsburgh, PA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-note" id="formNote"></p>
+                </form>
+            </div>
+
+            <div class="social-links">
+                <h3>Connect With Me</h3>
+                <div class="social-icons">
+                    <a href="https://github.com/blenmekonen84" target="_blank" rel="noopener noreferrer" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/blen-mekonen-027bb131a/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:blenmekonen1@gmail.com" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p>&copy; 2026 Blen Mekonen. All rights reserved.</p>
+                    <p>Designed and built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Me</h4>
+                    <div class="footer-social">
+                        <a href="https://github.com/blenmekonen84" target="_blank" rel="noopener noreferrer" title="GitHub">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/blen-mekonen-027bb131a/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
