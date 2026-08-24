@@ -24,18 +24,58 @@ if (currentTheme === 'dark') {
     themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
 }
 
-themeToggle.addEventListener('click', () => {
-    const isDarkMode = document.body.classList.toggle('dark-mode');
-    
-    if (isDarkMode) {
+function applyTheme(isDark) {
+    if (isDark) {
+        document.body.classList.add('dark-mode');
         localStorage.setItem('theme', 'dark');
         themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-        // Trigger paint animation
-        document.body.offsetHeight; // Force reflow
     } else {
+        document.body.classList.remove('dark-mode');
         localStorage.setItem('theme', 'light');
         themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
     }
+}
+
+themeToggle.addEventListener('click', (e) => {
+    const goingDark = !document.body.classList.contains('dark-mode');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Fallback: instant swap if the browser can't do View Transitions,
+    // or the person prefers reduced motion.
+    if (!document.startViewTransition || prefersReducedMotion) {
+        applyTheme(goingDark);
+        return;
+    }
+
+    // Circular reveal, expanding outward from wherever the toggle was
+    // triggered (the button for a click, screen center for the
+    // keyboard shortcut).
+    const x = e.isTrusted ? e.clientX : window.innerWidth / 2;
+    const y = e.isTrusted ? e.clientY : window.innerHeight / 2;
+    const endRadius = Math.hypot(
+        Math.max(x, window.innerWidth - x),
+        Math.max(y, window.innerHeight - y)
+    );
+
+    const transition = document.startViewTransition(() => {
+        applyTheme(goingDark);
+    });
+
+    transition.ready.then(() => {
+        document.documentElement.animate(
+            {
+                clipPath: [
+                    `circle(0px at ${x}px ${y}px)`,
+                    `circle(${endRadius}px at ${x}px ${y}px)`,
+                ],
+            },
+            {
+                duration: 550,
+                easing: 'ease-in-out',
+                pseudoElement: '::view-transition-new(root)',
+            }
+        );
+    });
 });
 
 // Contact Form Handler
@@ -163,8 +203,8 @@ scrollToTopBtn.style.cssText = `
     right: 30px;
     width: 50px;
     height: 50px;
-    background: linear-gradient(135deg, #8B6F47, #D4A574);
-    color: white;
+    background: var(--accent-solid, #670626);
+    color: var(--on-accent, #ffffff);
     border: none;
     border-radius: 50%;
     cursor: pointer;
@@ -173,7 +213,7 @@ scrollToTopBtn.style.cssText = `
     justify-content: center;
     font-size: 1.2rem;
     z-index: 999;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 12px rgba(103, 6, 38, 0.3);
     transition: all 0.3s ease;
 `;
 
