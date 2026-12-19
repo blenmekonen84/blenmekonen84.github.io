@@ -199,8 +199,8 @@ body.dark-mode .navbar {
   padding: 18px 0;
 }
 
-.logo a {
-  font-family: 'URW Chancery L', cursive;
+.logo {
+  font-family: var(--font-display);
   font-size: 2.1rem;
   font-weight: 700;
   color: var(--claret);
