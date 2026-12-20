@@ -6,7 +6,7 @@
     <title>Blen Mekonen | Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..900;1,6..96,500..900&family=Monsieur+La+Doulaise&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -16,7 +16,7 @@
         <div class="container">
             <div class="nav-content">
                 <div class="logo">
-                    <a href="#home">Blen Mekonen</a>
+                    <a href="#home">Blen</a>
                 </div>
                 <button class="menu-toggle" id="menuToggle">
                     <span></span>
@@ -42,7 +42,7 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1>Hi, I'm <span class="highlight">Blen Mekonen</span></h1>
+                    <h1><span class="script-accent hero-hi">Hi, I'm</span> <span class="highlight">Blen Mekonen</span></h1>
                     <p class="subtitle">Electrical and Computer Engineering Student at Carnegie Mellon University </p>
                     <p class="description">Building intelligent systems and innovative solutions. Currently exploring AI applications and systems-level programming.</p>
                     <div class="cta-buttons">
@@ -59,10 +59,18 @@
         </div>
     </section>
 
+    <!-- Decorative ticker -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>ENGINEER</span><i>&#10047;</i><span>BUILDER</span><i>&#10047;</i><span>RESEARCHER</span><i>&#10047;</i><span>INNOVATOR</span><i>&#10047;</i><span>CREATOR</span><i>&#10047;</i>
+            <span>ENGINEER</span><i>&#10047;</i><span>BUILDER</span><i>&#10047;</i><span>RESEARCHER</span><i>&#10047;</i><span>INNOVATOR</span><i>&#10047;</i><span>CREATOR</span><i>&#10047;</i>
+        </div>
+    </div>
+
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2>About Me</h2>
+            <h2>About <span class="script-accent">me</span></h2>
             <div class="about-content">
                 <div class="about-text">
                     <h3>Who I Am</h3>
@@ -111,9 +119,9 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="projects">
+    <section id="projects" class="projects wavy">
         <div class="container">
-            <h2>Featured Projects</h2>
+            <h2>Featured <span class="script-accent">projects</span></h2>
             <p class="section-subtitle">Here are some of my recent projects and work</p>
             
             <div class="projects-grid">
@@ -198,7 +206,7 @@
     <!-- Videos Section -->
     <section id="videos" class="videos">
         <div class="container">
-            <h2>Personal Projects</h2>
+            <h2>Personal <span class="script-accent">projects</span></h2>
             <p class="section-subtitle">Check out my chess games and baking adventures!</p>
             
             <div class="videos-grid">
@@ -235,9 +243,9 @@
                         <h3>Baking Game</h3>
                     </div>
                     <div class="video-container">
-                        <video controls preload="metadata" class="baking-video">
-                            <source src= "assets/baking-demo.mp4" type='video/mp4'>
-                            <a href="assets/baking-demo.mp4" download>Download the video</a>  
+                        <video controls playsinline preload="metadata" class="baking-video">
+                            <source src="assets/images/baking-demo.mp4#t=0.5" type="video/mp4">
+                            <a href="assets/images/baking-demo.mp4" download>Download the video</a>
                         </video>
                     </div>
                     <div class="video-description">
@@ -258,9 +266,9 @@
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="experience">
+    <section id="experience" class="experience wavy">
         <div class="container">
-            <h2>Experience</h2>
+            <h2><span class="script-accent">my</span> Experience</h2>
             
             <div class="timeline">
                 <div class="timeline-item">
@@ -303,9 +311,9 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <section id="contact" class="contact wavy">
         <div class="container">
-            <h2>Get In Touch</h2>
+            <h2>Get in <span class="script-accent">touch</span></h2>
             <p class="section-subtitle">Feel free to reach out. I'm always interested in connecting with fellow engineers and innovators!</p>
             
             <div class="contact-content">
@@ -366,7 +374,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer wavy">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
