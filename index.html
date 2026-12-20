@@ -51,8 +51,17 @@
                     </div>
                 </div>
                 <div class="hero-image">
-                    <div class="profile-photo-wrapper">
-                        <img src="assets/images/profile.png" alt="Blen Mekonen" class="profile-photo">
+                    <div class="photo-stack">
+                        <div class="profile-photo-wrapper">
+                            <img src="assets/images/profile.png" alt="Blen Mekonen" class="profile-photo">
+                        </div>
+                        <div class="photo-badge" aria-hidden="true">
+                            <svg viewBox="0 0 120 120">
+                                <defs><path id="badgeCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+                                <text><textPath href="#badgeCircle" textLength="274" lengthAdjust="spacing">ENGINEER &#8226; RESEARCHER &#8226; BUILDER &#8226;</textPath></text>
+                            </svg>
+                            <span>ECE</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -62,8 +71,8 @@
     <!-- Decorative ticker -->
     <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-            <span>ENGINEER</span><i>&#10047;</i><span>BUILDER</span><i>&#10047;</i><span>RESEARCHER</span><i>&#10047;</i><span>INNOVATOR</span><i>&#10047;</i><span>CREATOR</span><i>&#10047;</i>
-            <span>ENGINEER</span><i>&#10047;</i><span>BUILDER</span><i>&#10047;</i><span>RESEARCHER</span><i>&#10047;</i><span>INNOVATOR</span><i>&#10047;</i><span>CREATOR</span><i>&#10047;</i>
+            <span>ENGINEER</span><i>&#8226;</i><span>BUILDER</span><i>&#8226;</i><span>RESEARCHER</span><i>&#8226;</i><span>BAKER</span><i>&#8226;</i><span>CHESS PLAYER</span><i>&#8226;</i>
+            <span>ENGINEER</span><i>&#8226;</i><span>BUILDER</span><i>&#8226;</i><span>RESEARCHER</span><i>&#8226;</i><span>BAKER</span><i>&#8226;</i><span>CHESS PLAYER</span><i>&#8226;</i>
         </div>
     </div>
 
@@ -109,6 +118,7 @@
                                 <span class="skill-tag">Linux</span>
                                 <span class="skill-tag">Git</span>
                                 <span class="skill-tag">Circuit Design</span>
+                                <span class="skill-tag">Arduino</span>
                                 <span class="skill-tag">Cloud Computing</span>
                             </div>
                         </div>
@@ -129,22 +139,51 @@
                 <div class="project-card">
                     <div class="project-image">
                         <div class="image-placeholder-small">
-                            <i class="fas fa-radio"></i>
+                            <i class="fas fa-hands"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>AM Radio Receiver</h3>
-                        <p class="project-subtitle">Carnegie Mellon University</p>
-                        <p>Built and analyzed an AM radio receiver using LC resonance circuits. Applied frequency domain analysis (FFT) to identify carrier signals. Investigated amplitude modulation and demodulation using diode rectification and RC filtering.</p>
+                        <h3>Speech-to-ASL Fingerspelling Robotic Hand</h3>
+                        <p class="project-subtitle">Build18, Carnegie Mellon University &middot; Nov 2026 &ndash; Present &middot; Team of 4</p>
+                        <ul class="project-points">
+                            <li>Developing an accessibility-focused robotic hand designed to translate spoken English into American Sign Language (ASL) fingerspelling through speech recognition and servo-controlled finger movements.</li>
+                            <li>Designing an integrated hardware-software system using Python, Whisper speech recognition, Arduino microcontrollers, and PWM-driven servos to coordinate 9&ndash;10 degrees of freedom for finger articulation and wrist motion.</li>
+                        </ul>
                         <div class="project-tags">
-                            <span>Circuit Design</span>
-                            <span>Signal Processing</span>
-                            <span>FFT Analysis</span>
+                            <span>Robotics</span>
+                            <span>Python</span>
+                            <span>Whisper</span>
+                            <span>Arduino</span>
+                            <span>Accessibility</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-small">
+                            <i class="fas fa-heart-pulse"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Infrared Heart Rate Monitor</h3>
+                        <p class="project-subtitle">Carnegie Mellon University | 18-220 &middot; Fall 2026</p>
+                        <ul class="project-points">
+                            <li>Designed and prototyped a non-invasive heart rate monitoring system using photoplethysmography (PPG), infrared LEDs, and reverse-biased photodiodes to detect variations in blood volume.</li>
+                            <li>Implemented a multistage analog signal processing circuit using transimpedance amplifiers, RC high-pass filters, and TL072 operational amplifiers to remove DC offsets and amplify weak physiological signals.</li>
+                            <li>Characterized circuit performance using oscilloscope measurements and integrated a voltage-threshold LED indicator for real-time heartbeat detection.</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span>Analog Circuits</span>
+                            <span>Op Amps</span>
+                            <span>Filters</span>
+                            <span>PPG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
                 <div class="project-card">
                     <div class="project-image">
                         <div class="image-placeholder-small">
@@ -163,39 +202,21 @@
                     </div>
                 </div>
 
-                <!-- Project 3 -->
+                <!-- Project 4 -->
                 <div class="project-card">
                     <div class="project-image">
                         <div class="image-placeholder-small">
-                            <i class="fas fa-graduation-cap"></i>
+                            <i class="fas fa-radio"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>CMU Courses Platform</h3>
-                        <p class="project-subtitle">Scotty Labs</p>
-                        <p>Contributing to the revamp of CMU's course infrastructure on both backend and frontend. Currently learning Rust to deepen understanding of systems-level programming and improve platform performance.</p>
+                        <h3>AM Radio Receiver</h3>
+                        <p class="project-subtitle">Carnegie Mellon University</p>
+                        <p>Built and analyzed an AM radio receiver using LC resonance circuits. Applied frequency domain analysis (FFT) to identify carrier signals. Investigated amplitude modulation and demodulation using diode rectification and RC filtering.</p>
                         <div class="project-tags">
-                            <span>Full Stack</span>
-                            <span>Rust</span>
-                            <span>Systems</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 - Placeholder -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="image-placeholder-small">
-                            <i class="fas fa-cube"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Coming Soon</h3>
-                        <p class="project-subtitle">New Project in Development</p>
-                        <p>I'm constantly working on new projects. Check back soon for updates on exciting new work combining AI, embedded systems, and innovative applications.</p>
-                        <div class="project-tags">
-                            <span>Placeholder</span>
-                            <span>Stay Tuned</span>
+                            <span>Circuit Design</span>
+                            <span>Signal Processing</span>
+                            <span>FFT Analysis</span>
                         </div>
                     </div>
                 </div>
@@ -217,10 +238,10 @@
                         <h3>Chess Game</h3>
                     </div>
                     <div class="video-container">
-                        <iframe width="100%" height="400" src="https://blenmekonen84.github.io/chess-game/" 
-                                title="Chess Game" frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                allowfullscreen></iframe>
+                        <a class="game-preview" href="https://blenmekonen84.github.io/chess-game/" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/images/chess-preview.png" alt="Screenshot of the chess game board" loading="lazy">
+                            <span class="play-overlay"><i class="fas fa-play"></i> Play Chess</span>
+                        </a>
                     </div>
                     <div class="video-description">
                         <h4>Interactive Chess Game</h4>
@@ -271,6 +292,19 @@
             <h2><span class="script-accent">my</span> Experience</h2>
             
             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Undergraduate Research Fellow, PITA</h3>
+                        <p class="timeline-date">Carnegie Mellon University &middot; January 2027 – Present</p>
+                        <p class="timeline-project">Low-SWaP MEMS Quartz Crystal Oscillators for GPS-Denied Environments | Piazza Lab</p>
+                        <ul class="timeline-points">
+                            <li>Investigate low-size, weight, and power (SWaP) MEMS quartz crystal oscillators for reliable frequency generation in GPS-denied environments.</li>
+                            <li>Characterize oscillator performance through phase noise measurements, experimental testing, and data analysis in collaboration with graduate researchers.</li>
+                        </ul>
+                    </div>
+                </div>
+
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">

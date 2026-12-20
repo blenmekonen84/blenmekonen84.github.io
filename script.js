@@ -79,50 +79,69 @@ themeToggle.addEventListener('click', (e) => {
 });
 
 // Contact Form Handler
+// To get messages in your inbox: make a free form at https://formspree.io,
+// then paste its address here, e.g. 'https://formspree.io/f/abcdwxyz'.
+// Until then, the form opens the visitor's email app with the message filled in.
+const FORM_ENDPOINT = '';
+const MY_EMAIL = 'blenmekonen1@gmail.com';
+
 const contactForm = document.getElementById('contactForm');
 const formNote = document.getElementById('formNote');
 
 contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-    
+
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
     const message = document.getElementById('message').value.trim();
-    
+
     // Basic validation
     if (!name || !email || !message) {
         showFormMessage('Please fill in all fields', 'error');
         return;
     }
-    
+
     if (!isValidEmail(email)) {
         showFormMessage('Please enter a valid email address', 'error');
         return;
     }
-    
-    // Simulate form submission (you can replace this with actual backend)
+
+    // No form service set up yet: open the visitor's email app instead
+    if (!FORM_ENDPOINT) {
+        const subject = encodeURIComponent('Portfolio message from ' + name);
+        const body = encodeURIComponent(message + '\n\n- ' + name + ' (' + email + ')');
+        window.location.href = 'mailto:' + MY_EMAIL + '?subject=' + subject + '&body=' + body;
+        showFormMessage('Your email app should open with your message. Just hit send!', 'success');
+        return;
+    }
+
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+    submitBtn.disabled = true;
+    showFormMessage('Sending...', '');
+
     try {
-        // In a real application, you would send this to a backend service
-        // For now, we'll just show a success message and log the data
-        console.log({
-            name: name,
-            email: email,
-            message: message,
-            timestamp: new Date()
+        const response = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name, email, message })
         });
-        
-        showFormMessage('✓ Message sent successfully! I\'ll get back to you soon.', 'success');
+
+        if (!response.ok) throw new Error('Status ' + response.status);
+
+        showFormMessage('\u2713 Message sent! I\'ll get back to you soon.', 'success');
         contactForm.reset();
-        
+
         // Clear message after 5 seconds
         setTimeout(() => {
             formNote.textContent = '';
-            formNote.className = '';
+            formNote.className = 'form-note';
         }, 5000);
-        
+
     } catch (error) {
-        showFormMessage('Error sending message. Please try again.', 'error');
+        showFormMessage('Something went wrong. Please email me directly at ' + MY_EMAIL, 'error');
         console.error('Form submission error:', error);
+    } finally {
+        submitBtn.disabled = false;
     }
 });
 
@@ -133,7 +152,7 @@ function isValidEmail(email) {
 
 function showFormMessage(message, type) {
     formNote.textContent = message;
-    formNote.className = type;
+    formNote.className = 'form-note' + (type ? ' ' + type : '');
 }
 
 // Smooth scroll for navigation links (enhanced)
