@@ -1,4 +1,5 @@
 # Blen Mekonen - Personal Portfolio Website
+https://blenmekonen84.github.io/
 
 A modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript. Features a professional design with dark mode support, smooth animations, and interactive elements.
 
